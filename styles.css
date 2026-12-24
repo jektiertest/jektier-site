@@ -360,6 +360,12 @@ section[id]{scroll-margin-top:calc(var(--head-h) + 12px)}
 
 .more{margin-top:var(--s5)}
 
+
+/* ---------- تفاصيل الضبط ---------- */
+h1,h2,.pkg .price,.svc-card .price{text-wrap:balance}
+.tel{direction:ltr;unicode-bidi:isolate;display:inline-block}
+.table td:first-child{font-weight:700;color:#fff}
+
 @media(prefers-reduced-motion:reduce){
   *,*::before,*::after{animation-duration:.01ms!important;transition-duration:.01ms!important;scroll-behavior:auto!important}
 }

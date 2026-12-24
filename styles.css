@@ -122,3 +122,5 @@ h3{font-size:1.12rem;font-weight:700}
 @media(min-width:900px){.site-foot{padding-bottom:40px}}
 
 @media(max-width:899px){.head-in .btn-sm{display:none}}
+
+section[id]{scroll-margin-top:84px}

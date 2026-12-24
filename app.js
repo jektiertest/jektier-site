@@ -4,32 +4,6 @@
 
   var WA = "201003546212";
 
-  // ---------- الثمانية خدمات ----------
-  var SERVICES = [
-    { n: 1, name: "QR كافيتريا بالترابيزات", what: "كل ترابيزة بكود يفتح على رقمها، والطلب يوصل للكاشير بالترابيزة والصنف.", price: "٦,٠٠٠ ج.م + ٦٠٠ ج.م شهريًا", dur: "من ٥ إلى ١٠ أيام" },
-    { n: 2, name: "صفحة هبوط", what: "صفحة واحدة بهدف واحد، سريعة على الموبايل، مع تتبع.", price: "٦,٠٠٠ ج.م", dur: "من ٢ إلى ٤ أيام" },
-    { n: 3, name: "صفحات سوبر ماركت على شيتس وفورم", what: "منتجاتك وعروضك على صفحة، والطلبات في شيت واحد وواتساب.", price: "٥,٠٠٠ ج.م + ٤٠٠ ج.م شهريًا", dur: "من ٤ إلى ٧ أيام" },
-    { n: 4, name: "QR دفع (فودافون كاش / إنستايباي)", what: "صفحة فيها كود QR لرقم المحفظة وزرار نسخ، وكل التحويلات بتتسجل في شيت.", price: "١,٢٠٠ ج.م", extra: "كإضافة مع أي خدمة: ٨٠٠ ج.م", dur: "نص يوم" },
-    { n: 5, name: "QR لينك تري بأقسام", what: "لينك واحد لكل حاجة بكود QR للطباعة على الفلاير والفاتورة.", price: "١,٥٠٠ ج.م", extra: "كإضافة مع أي خدمة: ٨٠٠ ج.م", dur: "يوم واحد" },
-    { n: 6, name: "توثيق جوجل", what: "Google Business Profile وSearch Console وAnalytics، وربط الخريطة، وتقرير شهري.", price: "٣,٠٠٠ ج.م + ١,٥٠٠ ج.م شهريًا", dur: "من ٢ إلى ٣ أيام" },
-    { n: 7, name: "موقع كامل", what: "٥–٧ صفحات + خريطة + زرار واتساب، وبيظهر على جوجل.", price: "من ١٤,٠٠٠ إلى ١٨,٠٠٠ ج.م", dur: "من ٧ إلى ١٤ يوم" },
-    { n: 8, name: "تطبيق (PWA)", what: "موقع بيتثبت على شاشة الموبايل باسمك وأيقونتك، مش تطبيق على App Store أو Google Play.", price: "١٨,٠٠٠ ج.م", dur: "من ١٠ إلى ٢٠ يوم" }
-  ];
-
-  var grid = document.getElementById("paidGrid");
-  if (grid) {
-    grid.innerHTML = SERVICES.map(function (s) {
-      var href = "https://wa.me/" + WA + "?text=" + encodeURIComponent("عايز " + s.name);
-      return '<article class="svc">' +
-        '<h3>' + s.n + ". " + s.name + "</h3>" +
-        '<p class="what">' + s.what + "</p>" +
-        '<div class="row"><span class="p">' + s.price + "</span><span class=\"d\">" + s.dur + "</span></div>" +
-        (s.extra ? '<p class="extra">' + s.extra + "</p>" : "") +
-        '<a class="go" href="' + href + '">اطلب دي على واتساب ←</a>' +
-        "</article>";
-    }).join("");
-  }
-
   // ---------- مواقيت الصلاة ----------
   var strip = document.getElementById("prayer");
   var list = document.getElementById("prayerList");
@@ -97,23 +71,22 @@
     burger.addEventListener("click", function () {
       var open = nav.classList.toggle("open");
       burger.setAttribute("aria-expanded", open ? "true" : "false");
-      if (open) {
-        nav.style.display = "flex";
-        nav.style.position = "absolute";
-        nav.style.flexDirection = "column";
-        nav.style.top = "64px";
-        nav.style.insetInlineStart = "0";
-        nav.style.right = "0";
-        nav.style.background = "#070B2A";
-        nav.style.padding = "14px 18px";
-        nav.style.borderBottom = "1px solid #232A55";
-        nav.style.gap = "12px";
-      } else {
-        nav.style.display = "";
-      }
+      burger.textContent = open ? "✕" : "☰";
     });
     nav.addEventListener("click", function (e) {
-      if (e.target.tagName === "A") { nav.classList.remove("open"); nav.style.display = ""; }
+      if (e.target.tagName === "A") {
+        nav.classList.remove("open");
+        burger.setAttribute("aria-expanded", "false");
+        burger.textContent = "☰";
+      }
+    });
+    document.addEventListener("keydown", function (e) {
+      if (e.key === "Escape" && nav.classList.contains("open")) {
+        nav.classList.remove("open");
+        burger.setAttribute("aria-expanded", "false");
+        burger.textContent = "☰";
+        burger.focus();
+      }
     });
   }
 })();

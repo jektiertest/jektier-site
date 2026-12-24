@@ -4,15 +4,20 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>الأسعار | جيكتر</title>
-<meta name="description" content="أسعار جيكتر معلنة: ثمانية خدمات بسعر كل واحدة ومدتها، وثلاث باقات، والأسعار الشهرية. مفيش سعر بيتغير بعد ما تدفع.">
+<meta name="description" content="أسعار جيكتر معلنة: الباقات الثلاث من ٧,٥٠٠ ج.م، وثمانية خدمات بأسعارها ومدتها، والخدمات الشهرية. السعر ثابت بعد الاتفاق.">
 <link rel="canonical" href="https://jektiertest.github.io/jektier-site/pricing.html">
 <meta property="og:type" content="website">
+<meta property="og:locale" content="ar_EG">
+<meta property="og:site_name" content="جيكتر">
 <meta property="og:title" content="الأسعار | جيكتر">
-<meta property="og:description" content="ثمانية خدمات بأسعارها ومدتها، وثلاث باقات، والأسعار الشهرية — كلها معلنة.">
+<meta property="og:description" content="أسعار جيكتر معلنة: الباقات الثلاث من ٧,٥٠٠ ج.م، وثمانية خدمات بأسعارها ومدتها، والخدمات الشهرية. السعر ثابت بعد الاتفاق.">
 <meta property="og:image" content="https://jektiertest.github.io/jektier-site/og.png">
 <meta property="og:url" content="https://jektiertest.github.io/jektier-site/pricing.html">
 <meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="الأسعار | جيكتر">
+<meta name="twitter:description" content="أسعار جيكتر معلنة: الباقات الثلاث من ٧,٥٠٠ ج.م، وثمانية خدمات بأسعارها ومدتها، والخدمات الشهرية. السعر ثابت بعد الاتفاق.">
 <meta name="twitter:image" content="https://jektiertest.github.io/jektier-site/og.png">
+<meta name="theme-color" content="#070B2A">
 <link rel="icon" href="logo-gear.png">
 <link rel="apple-touch-icon" href="logo-gear.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -24,26 +29,36 @@
 
 <header class="site-head">
   <div class="wrap head-in">
-    <a class="brand" href="index.html">
-      <img src="logo-gear.png" alt="شعار جيكتر" width="38" height="38">
+    <a class="brand" href="index.html" aria-label="جيكتر — الصفحة الرئيسية">
+      <img src="logo-gear.png" alt="" width="38" height="38">
       <span>JEKTIER</span>
     </a>
-    <nav class="nav" id="nav">
+    <nav class="nav" id="nav" aria-label="أقسام الموقع">
       <a href="index.html#services">الخدمات</a>
-      <a href="pricing.html">الأسعار</a>
+      <a href="pricing.html" aria-current="page">الأسعار</a>
       <a href="work.html">أعمالنا</a>
       <a href="index.html#about">عن جيكتر</a>
       <a href="index.html#contact">تواصل</a>
     </nav>
-    <a class="btn btn-sm" href="https://wa.me/201003546212">كلّمنا على واتساب</a>
-    <button class="burger" id="burger" aria-label="القائمة" aria-expanded="false">☰</button>
+    <div class="head-actions">
+      <a class="btn btn--sm" href="https://wa.me/201003546212">كلّمنا على واتساب</a>
+      <button class="burger" id="burger" type="button" aria-label="القائمة" aria-expanded="false" aria-controls="nav">☰</button>
+    </div>
   </div>
 </header>
 
+<div class="prayer" id="prayer" hidden>
+  <div class="wrap prayer-in">
+    <span class="prayer-city">مواقيت الصلاة · الغردقة</span>
+    <div class="prayer-list" id="prayerList"></div>
+  </div>
+</div>
+
 <main>
 
-<section class="hero small-hero">
-  <div class="wrap">
+<section class="hero">
+  <div class="wrap hero-in">
+    <p class="eyebrow">أسعار معلنة</p>
     <h1>الأسعار</h1>
     <p class="lead">كل سعر هنا معلن قبل الشغل. بتشوف نموذج شغّال وتجرّبه، وبعدها تدفع. والأرقام دي مابتتغيرش بعد ما تدفع.</p>
   </div>
@@ -51,57 +66,111 @@
 
 <section class="sec">
   <div class="wrap">
-    <h2>الباقات الثلاث</h2>
-    <p class="sec-sub">لو مش عارف تبدأ منين، ابدأ من الباقة. ولو عايز حاجة واحدة بس، انزل لجدول الخدمات.</p>
-    <div class="grid3">
+    <div class="sec-head">
+      <h2>الباقات الثلاث</h2>
+      <p>لو مش عارف تبدأ منين، ابدأ من الباقة. ولو عايز حاجة واحدة بس، انزل لجدول الخدمات.</p>
+    </div>
+    <div class="grid grid--3">
       <article class="card pkg">
         <h3>ابدأ</h3>
         <p class="muted">صفحة هبوط + منيو أو كتالوج QR + زرار واتساب ولينك مباشر.</p>
         <p class="price">٧,٥٠٠ ج.م</p>
-        <p class="muted small">مناسبة لـ: صفحة هبوط، سوبر ماركت صغير، لينك تري.</p>
-        <a class="btn btn-ghost" href="https://wa.me/201003546212?text=%D8%B9%D8%A7%D9%8A%D8%B2%20%D8%A8%D8%A7%D9%82%D8%A9%20%D8%A7%D8%A8%D8%AF%D8%A3">اطلب الباقة</a>
+        <p class="fits">مناسبة لـ: صفحة هبوط، سوبر ماركت صغير، لينك تري.</p>
+        <a class="btn btn--ghost" href="https://wa.me/201003546212?text=%D8%B9%D8%A7%D9%8A%D8%B2%20%D8%A8%D8%A7%D9%82%D8%A9%20%D8%A7%D8%A8%D8%AF%D8%A3">اطلب الباقة</a>
       </article>
-      <article class="card pkg feat">
+      <article class="card pkg pkg--feat">
         <h3>الشغل الكامل</h3>
         <p class="muted">موقع كامل + بوت واتساب + لوحة تشوف منها الطلبات + ربط وأتمتة.</p>
         <p class="price">٢٤,٠٠٠ ج.م، و٢,٥٠٠ ج.م شهريًا</p>
-        <p class="muted small">مناسبة لـ: موقع كامل، QR كافيتريا، تطبيق على الموبايل. وبتوصل ٣٣,٠٠٠ حسب حجم الموقع.</p>
+        <p class="fits">مناسبة لـ: موقع كامل، QR كافيتريا، تطبيق على الموبايل. وبتوصل ٣٣,٠٠٠ حسب حجم الموقع.</p>
         <a class="btn" href="https://wa.me/201003546212?text=%D8%B9%D8%A7%D9%8A%D8%B2%20%D8%A8%D8%A7%D9%82%D8%A9%20%D8%A7%D9%84%D8%B4%D8%BA%D9%84%20%D8%A7%D9%84%D9%83%D8%A7%D9%85%D9%84">اطلب الباقة</a>
       </article>
       <article class="card pkg">
         <h3>متجر كامل</h3>
         <p class="muted">متجر + البوت + لوحة إدارة + دفع وشحن حسب المتاح للمشروع.</p>
         <p class="price">من ٤٩,٠٠٠ ج.م، و٢,٥٠٠ ج.م شهريًا</p>
-        <p class="muted small">مناسبة لـ: متجر بيدخل عليه البوت ولوحة إدارة.</p>
-        <a class="btn btn-ghost" href="https://wa.me/201003546212?text=%D8%B9%D8%A7%D9%8A%D8%B2%20%D8%A8%D8%A7%D9%82%D8%A9%20%D9%85%D8%AA%D8%AC%D8%B1%20%D9%83%D8%A7%D9%85%D9%84">اطلب الباقة</a>
+        <p class="fits">مناسبة لـ: متجر بيدخل عليه البوت ولوحة إدارة.</p>
+        <a class="btn btn--ghost" href="https://wa.me/201003546212?text=%D8%B9%D8%A7%D9%8A%D8%B2%20%D8%A8%D8%A7%D9%82%D8%A9%20%D9%85%D8%AA%D8%AC%D8%B1%20%D9%83%D8%A7%D9%85%D9%84">اطلب الباقة</a>
       </article>
     </div>
   </div>
 </section>
 
-<section class="sec alt">
+<section class="sec sec--alt">
   <div class="wrap">
-    <h2>الخدمات الثمانية</h2>
-    <p class="sec-sub">كل خدمة بسعرها ومدتها، والباقة اللي بتناسبها لو حبيت تاخدها جوّه باقة.</p>
+    <div class="sec-head">
+      <h2>الخدمات الثمانية</h2>
+      <p>كل خدمة بسعرها ومدتها، والباقة اللي بتناسبها لو حبيت تاخدها جوّه باقة.</p>
+    </div>
     <div class="table-wrap">
-      <table class="price-table">
+      <table class="table">
         <thead>
           <tr><th>الخدمة</th><th>بتعمل إيه</th><th>السعر</th><th>المدة</th><th>الباقة المناسبة</th></tr>
         </thead>
         <tbody>
-          <tr><td>QR كافيتريا بالترابيزات</td><td>كل ترابيزة بكود يفتح على رقمها، والطلب يوصل للكاشير بالترابيزة والصنف.</td><td>٦,٠٠٠ ج.م تأسيس، و٦٠٠ ج.م شهريًا</td><td>من ٥ إلى ١٠ أيام</td><td>الشغل الكامل، أو منفردة</td></tr>
-          <tr><td>صفحة هبوط</td><td>صفحة واحدة بهدف واحد، سريعة على الموبايل، مع تتبع.</td><td>٦,٠٠٠ ج.م</td><td>من ٢ إلى ٤ أيام</td><td>ابدأ</td></tr>
-          <tr><td>صفحات سوبر ماركت على شيتس وفورم</td><td>منتجاتك وعروضك على صفحة، والطلبات في شيت واحد وواتساب.</td><td>٥,٠٠٠ ج.م تأسيس، و٤٠٠ ج.م شهريًا</td><td>من ٤ إلى ٧ أيام</td><td>ابدأ</td></tr>
-          <tr><td>QR دفع (فودافون كاش / إنستايباي)</td><td>صفحة فيها كود لرقم المحفظة وزرار نسخ، وكل التحويلات بتتسجل في شيت.</td><td>١,٢٠٠ ج.م — وإضافة ٨٠٠ ج.م مع أي خدمة</td><td>نص يوم</td><td>إضافة مع أي باقة</td></tr>
-          <tr><td>QR لينك تري بأقسام</td><td>لينك واحد لكل حاجة بكود للطباعة على الفلاير والفاتورة.</td><td>١,٥٠٠ ج.م — وإضافة ٨٠٠ ج.م</td><td>يوم واحد</td><td>إضافة مع أي باقة</td></tr>
-          <tr><td>توثيق جوجل</td><td>ملف نشاطك على جوجل، وربط الخريطة، وضبط الاسم والصور والمواعيد، وتقرير شهري.</td><td>٣,٠٠٠ ج.م تأسيس، و١,٥٠٠ ج.م شهريًا</td><td>من ٢ إلى ٣ أيام</td><td>إضافة مع أي باقة</td></tr>
-          <tr><td>موقع كامل</td><td>٥–٧ صفحات، خريطة، وزرار واتساب، وبيظهر على جوجل.</td><td>من ١٤,٠٠٠ إلى ١٨,٠٠٠ ج.م</td><td>من ٧ إلى ١٤ يوم</td><td>الشغل الكامل</td></tr>
-          <tr><td>تطبيق على الموبايل (ويب)</td><td>موقع بيتثبت على شاشة الموبايل باسمك وأيقونتك. مش تطبيق على متاجر التطبيقات.</td><td>١٨,٠٠٠ ج.م</td><td>من ١٠ إلى ٢٠ يوم</td><td>الشغل الكامل</td></tr>
+          <tr>
+            <td>QR كافيتريا بالترابيزات</td>
+            <td data-label="بتعمل إيه">كل ترابيزة بكود يفتح على رقمها، والطلب يوصل للكاشير بالترابيزة والصنف.</td>
+            <td class="price-cell" data-label="السعر">٦,٠٠٠ ج.م تأسيس، و٦٠٠ ج.م شهريًا</td>
+            <td class="muted-cell" data-label="المدة">من ٥ إلى ١٠ أيام</td>
+            <td class="muted-cell" data-label="الباقة المناسبة">الشغل الكامل، أو منفردة</td>
+          </tr>
+          <tr>
+            <td>صفحة هبوط</td>
+            <td data-label="بتعمل إيه">صفحة واحدة بهدف واحد، سريعة على الموبايل، مع تتبع.</td>
+            <td class="price-cell" data-label="السعر">٦,٠٠٠ ج.م</td>
+            <td class="muted-cell" data-label="المدة">من ٢ إلى ٤ أيام</td>
+            <td class="muted-cell" data-label="الباقة المناسبة">ابدأ</td>
+          </tr>
+          <tr>
+            <td>صفحات سوبر ماركت على شيتس وفورم</td>
+            <td data-label="بتعمل إيه">منتجاتك وعروضك على صفحة، والطلبات في شيت واحد وواتساب.</td>
+            <td class="price-cell" data-label="السعر">٥,٠٠٠ ج.م تأسيس، و٤٠٠ ج.م شهريًا</td>
+            <td class="muted-cell" data-label="المدة">من ٤ إلى ٧ أيام</td>
+            <td class="muted-cell" data-label="الباقة المناسبة">ابدأ</td>
+          </tr>
+          <tr>
+            <td>QR دفع (فودافون كاش / إنستايباي)</td>
+            <td data-label="بتعمل إيه">صفحة فيها كود لرقم المحفظة وزرار نسخ، وكل التحويلات بتتسجل في شيت.</td>
+            <td class="price-cell" data-label="السعر">١,٢٠٠ ج.م — وإضافة ٨٠٠ ج.م مع أي خدمة</td>
+            <td class="muted-cell" data-label="المدة">نص يوم</td>
+            <td class="muted-cell" data-label="الباقة المناسبة">إضافة مع أي باقة</td>
+          </tr>
+          <tr>
+            <td>QR لينك تري بأقسام</td>
+            <td data-label="بتعمل إيه">لينك واحد لكل حاجة بكود للطباعة على الفلاير والفاتورة.</td>
+            <td class="price-cell" data-label="السعر">١,٥٠٠ ج.م — وإضافة ٨٠٠ ج.م</td>
+            <td class="muted-cell" data-label="المدة">يوم واحد</td>
+            <td class="muted-cell" data-label="الباقة المناسبة">إضافة مع أي باقة</td>
+          </tr>
+          <tr>
+            <td>توثيق جوجل</td>
+            <td data-label="بتعمل إيه">ملف نشاطك على جوجل، وربط الخريطة، وضبط الاسم والصور والمواعيد، وتقرير شهري.</td>
+            <td class="price-cell" data-label="السعر">٣,٠٠٠ ج.م تأسيس، و١,٥٠٠ ج.م شهريًا</td>
+            <td class="muted-cell" data-label="المدة">من ٢ إلى ٣ أيام</td>
+            <td class="muted-cell" data-label="الباقة المناسبة">إضافة مع أي باقة</td>
+          </tr>
+          <tr>
+            <td>موقع كامل</td>
+            <td data-label="بتعمل إيه">٥–٧ صفحات، خريطة، وزرار واتساب، وبيظهر على جوجل.</td>
+            <td class="price-cell" data-label="السعر">من ١٤,٠٠٠ إلى ١٨,٠٠٠ ج.م</td>
+            <td class="muted-cell" data-label="المدة">من ٧ إلى ١٤ يوم</td>
+            <td class="muted-cell" data-label="الباقة المناسبة">الشغل الكامل</td>
+          </tr>
+          <tr>
+            <td>تطبيق على الموبايل (ويب)</td>
+            <td data-label="بتعمل إيه">موقع بيتثبت على شاشة الموبايل باسمك وأيقونتك. مش تطبيق على متاجر التطبيقات.</td>
+            <td class="price-cell" data-label="السعر">١٨,٠٠٠ ج.م</td>
+            <td class="muted-cell" data-label="المدة">من ١٠ إلى ٢٠ يوم</td>
+            <td class="muted-cell" data-label="الباقة المناسبة">الشغل الكامل</td>
+          </tr>
         </tbody>
       </table>
     </div>
-    <div class="notes">
+    <div class="callout">
       <p>الـQR اللي بيفتح دفع جوه تطبيق فودافون كاش أو إنستايباي محتاج مزود دفع مرخّص وبفلوس. اللي بنعمله: صفحة فيها رقم المحفظة وكل التحويلات بتتسجل عندك.</p>
+    </div>
+    <div class="callout">
       <p>«تطبيق» هنا معناها موقع بيتثبت من المتصفح على شاشة الموبايل، مش تطبيق على متجر تطبيقات.</p>
     </div>
   </div>
@@ -109,32 +178,42 @@
 
 <section class="sec">
   <div class="wrap">
-    <h2>الشهري</h2>
-    <p class="sec-sub">خدمات بتتكرر كل شهر، وبتتاخد لوحدها أو مع أي باقة.</p>
+    <div class="sec-head">
+      <h2>الشهري</h2>
+      <p>خدمات بتتكرر كل شهر، وبتتاخد لوحدها أو مع أي باقة.</p>
+    </div>
     <div class="table-wrap">
-      <table class="price-table">
+      <table class="table">
         <thead><tr><th>الخدمة</th><th>السعر</th></tr></thead>
         <tbody>
-          <tr><td>محتوى (سوشيال ومقالات)</td><td>٦,٠٠٠ ج.م شهريًا</td></tr>
-          <tr><td>إدارة ملف جوجل</td><td>١,٥٠٠ ج.م شهريًا</td></tr>
-          <tr><td>إعلانات</td><td>١٥٪ بحد أدنى ٥,٠٠٠ ج.م</td></tr>
-          <tr><td>صيانة بعد الست شهور</td><td>٦٠٠ ج.م شهريًا</td></tr>
+          <tr><td>محتوى (سوشيال ومقالات)</td><td class="price-cell" data-label="السعر">٦,٠٠٠ ج.م شهريًا</td></tr>
+          <tr><td>إدارة ملف جوجل</td><td class="price-cell" data-label="السعر">١,٥٠٠ ج.م شهريًا</td></tr>
+          <tr><td>إعلانات</td><td class="price-cell" data-label="السعر">١٥٪ بحد أدنى ٥,٠٠٠ ج.م</td></tr>
+          <tr><td>صيانة بعد الست شهور</td><td class="price-cell" data-label="السعر">٦٠٠ ج.م شهريًا</td></tr>
         </tbody>
       </table>
     </div>
-    <div class="notes">
+    <div class="callout">
       <p>ميزانية الإعلانات، اشتراكات الأدوات، الدومين والاستضافة، وأي رسوم من جهة خارجية مش داخلة في السعر.</p>
+    </div>
+    <div class="callout">
       <p>مفيش ضمان ترتيب في جوجل ولا موافقة أو تحقق من جوجل. أي تعديل بعد الموافقة على النطاق بيتحسب لوحده.</p>
+    </div>
+    <div class="callout">
       <p>الدفع بعد تجربة النظام. ٦ شهور متابعة وصيانة مجانية. العميل يملك حساباته وبياناته وأنظمته.</p>
     </div>
   </div>
 </section>
 
-<section class="sec alt">
+<section class="sec sec--alt">
   <div class="wrap center">
-    <h2>مش لاقي اللي بتدور عليه؟</h2>
-    <p class="sec-sub center">ابعتلي وهقولك بصراحة إذا كان ده شغلنا ولا لأ.</p>
-    <p><a class="btn" href="https://wa.me/201003546212?text=%D8%B9%D9%86%D8%AF%D9%8A%20%D8%B7%D9%84%D8%A8%20%D9%85%D8%B4%20%D9%84%D8%A7%D9%82%D9%8A%D9%87%20%D9%81%D9%8A%20%D8%A7%D9%84%D8%A3%D8%B3%D8%B9%D8%A7%D8%B1">كلّمنا على واتساب</a></p>
+    <div class="sec-head">
+      <h2>مش لاقي اللي بتدور عليه؟</h2>
+      <p>ابعتلي وهقولك بصراحة إذا كان ده شغلنا ولا لأ.</p>
+    </div>
+    <div class="cta-row">
+      <a class="btn" href="https://wa.me/201003546212?text=%D8%B9%D9%86%D8%AF%D9%8A%20%D8%B7%D9%84%D8%A8%20%D9%85%D8%B4%20%D9%84%D8%A7%D9%82%D9%8A%D9%87%20%D9%81%D9%8A%20%D8%A7%D9%84%D8%A3%D8%B3%D8%B9%D8%A7%D8%B1">كلّمنا على واتساب</a>
+    </div>
   </div>
 </section>
 
@@ -147,12 +226,19 @@
       <span>JEKTIER</span>
     </div>
     <p class="muted small">موقع شغّال، وبوت يرد على عملاءك ٢٤ ساعة.</p>
+    <ul class="foot-links">
+      <li><a href="index.html#services">الخدمات</a></li>
+      <li><a href="pricing.html">الأسعار</a></li>
+      <li><a href="work.html">أعمالنا</a></li>
+      <li><a href="index.html#about">عن جيكتر</a></li>
+      <li><a href="index.html#contact">تواصل</a></li>
+    </ul>
     <p class="small"><a href="https://wa.me/201003546212">واتساب: +20 100 354 6212</a></p>
-    <p class="muted small">© ٢٠٢٦ جيكتر</p>
+    <p class="muted small">© ٢٠٢٦ جيكتر · القصير، البحر الأحمر</p>
   </div>
 </footer>
 
-<a class="float-wa" href="https://wa.me/201003546212" aria-label="واتساب">واتساب</a>
+<a class="float-wa" href="https://wa.me/201003546212" aria-label="كلّمنا على واتساب">واتساب</a>
 
 <script src="app.js"></script>
 </body>

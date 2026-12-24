@@ -4,15 +4,20 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>أعمالنا | جيكتر</title>
-<meta name="description" content="أعمال جيكتر: موقع جيكتر، كتالوج المعلم للزيوت، منفعة لشراء الخردة والمستعمل في القصير، وشاجي تورز لرحلات البحر الأحمر. كل مشروع بلينكه الشغّال.">
+<meta name="description" content="أعمال جيكتر: موقع جيكتر، الصياد برو للأسماك، كتالوج المعلم للزيوت، منفعة لشراء الخردة والمستعمل في القصير، وشاجي تورز لرحلات البحر الأحمر. كل مشروع بلينكه الشغّال.">
 <link rel="canonical" href="https://jektiertest.github.io/jektier-site/work.html">
 <meta property="og:type" content="website">
+<meta property="og:locale" content="ar_EG">
+<meta property="og:site_name" content="جيكتر">
 <meta property="og:title" content="أعمالنا | جيكتر">
-<meta property="og:description" content="أربعة مشاريع شغالة: جيكتر، المعلم للزيوت، منفعة، وشاجي تورز.">
+<meta property="og:description" content="أعمال جيكتر: موقع جيكتر، الصياد برو للأسماك، كتالوج المعلم للزيوت، منفعة لشراء الخردة والمستعمل في القصير، وشاجي تورز لرحلات البحر الأحمر. كل مشروع بلينكه الشغّال.">
 <meta property="og:image" content="https://jektiertest.github.io/jektier-site/og.png">
 <meta property="og:url" content="https://jektiertest.github.io/jektier-site/work.html">
 <meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="أعمالنا | جيكتر">
+<meta name="twitter:description" content="أعمال جيكتر: موقع جيكتر، الصياد برو للأسماك، كتالوج المعلم للزيوت، منفعة لشراء الخردة والمستعمل في القصير، وشاجي تورز لرحلات البحر الأحمر. كل مشروع بلينكه الشغّال.">
 <meta name="twitter:image" content="https://jektiertest.github.io/jektier-site/og.png">
+<meta name="theme-color" content="#070B2A">
 <link rel="icon" href="logo-gear.png">
 <link rel="apple-touch-icon" href="logo-gear.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -24,84 +29,122 @@
 
 <header class="site-head">
   <div class="wrap head-in">
-    <a class="brand" href="index.html">
-      <img src="logo-gear.png" alt="شعار جيكتر" width="38" height="38">
+    <a class="brand" href="index.html" aria-label="جيكتر — الصفحة الرئيسية">
+      <img src="logo-gear.png" alt="" width="38" height="38">
       <span>JEKTIER</span>
     </a>
-    <nav class="nav" id="nav">
+    <nav class="nav" id="nav" aria-label="أقسام الموقع">
       <a href="index.html#services">الخدمات</a>
       <a href="pricing.html">الأسعار</a>
-      <a href="work.html">أعمالنا</a>
+      <a href="work.html" aria-current="page">أعمالنا</a>
       <a href="index.html#about">عن جيكتر</a>
       <a href="index.html#contact">تواصل</a>
     </nav>
-    <a class="btn btn-sm" href="https://wa.me/201003546212">كلّمنا على واتساب</a>
-    <button class="burger" id="burger" aria-label="القائمة" aria-expanded="false">☰</button>
+    <div class="head-actions">
+      <a class="btn btn--sm" href="https://wa.me/201003546212">كلّمنا على واتساب</a>
+      <button class="burger" id="burger" type="button" aria-label="القائمة" aria-expanded="false" aria-controls="nav">☰</button>
+    </div>
   </div>
 </header>
 
+<div class="prayer" id="prayer" hidden>
+  <div class="wrap prayer-in">
+    <span class="prayer-city">مواقيت الصلاة · الغردقة</span>
+    <div class="prayer-list" id="prayerList"></div>
+  </div>
+</div>
+
 <main>
 
-<section class="hero small-hero">
-  <div class="wrap">
+<section class="hero">
+  <div class="wrap hero-in">
+    <p class="eyebrow">خمسة مشاريع شغالة</p>
     <h1>أعمالنا</h1>
-    <p class="lead">أربعة مشاريع شغالة على النت دلوقتي. كل واحد فيهم بيفتح وبيشتغل — اضغط على الاسم أو الصورة وجرّبه بنفسك.</p>
+    <p class="lead">خمسة مشاريع على النت دلوقتي. كل واحد فيهم بيفتح وبيشتغل — اضغط على الاسم أو الصورة وجرّبه بنفسك.</p>
   </div>
 </section>
 
 <section class="sec">
   <div class="wrap">
-    <div class="grid2 work">
-
+    <div class="grid grid--3">
       <article class="card work-card">
-        <a href="https://jektiertest.github.io/jektier-site/" aria-label="موقع جيكتر">
-          <img src="work-jektier.png" alt="لقطة من موقع جيكتر" loading="lazy">
+        <a class="work-card__media" href="https://jektiertest.github.io/jektier-site/" aria-label="جيكتر">
+          <img src="work-jektier.webp" alt="لقطة من جيكتر" loading="lazy" width="800" height="500">
         </a>
-        <h3><a href="https://jektiertest.github.io/jektier-site/">جيكتر</a></h3>
-        <p class="muted">الموقع اللي إنت فيه: عربي بالكامل، مواقيت صلاة بتتحدث لوحدها، وأسعار معلنة لكل خدمة.</p>
-        <p class="meta-line">النوع: موقع تعريفي · الحالة: شغّال</p>
-        <p><a class="go" href="https://jektiertest.github.io/jektier-site/">افتح الموقع ←</a></p>
+        <div class="work-card__body">
+          <h3 class="work-card__title"><a href="https://jektiertest.github.io/jektier-site/">جيكتر</a></h3>
+          <p class="work-card__desc">الموقع اللي إنت فيه: عربي بالكامل، مواقيت صلاة بتتحدث لوحدها، وأسعار معلنة لكل خدمة.</p>
+          <div class="work-card__foot">
+            <span class="tag">موقع تعريفي</span>
+            <a class="work-card__link" href="https://jektiertest.github.io/jektier-site/">افتح الموقع ←</a>
+          </div>
+        </div>
       </article>
-
       <article class="card work-card">
-        <a href="https://elmallem.lovable.app" aria-label="كتالوج المعلم للزيوت">
-          <img src="work-elmallem.png" alt="لقطة من كتالوج المعلم للزيوت" loading="lazy">
+        <a class="work-card__media" href="https://alsayadseafood.vercel.app" aria-label="الصياد برو">
+          <img src="work-sayad.webp" alt="لقطة من الصياد برو" loading="lazy" width="800" height="500">
         </a>
-        <h3><a href="https://elmallem.lovable.app">المعلم للزيوت</a></h3>
-        <p class="muted">كتالوج زيوت السيارات بماركاتها وأسعارها، بحث بالاسم أو البراند، والطلب على واتساب.</p>
-        <p class="meta-line">النوع: كتالوج وطلب · الحالة: شغّال</p>
-        <p><a class="go" href="https://elmallem.lovable.app">افتح الموقع ←</a></p>
+        <div class="work-card__body">
+          <h3 class="work-card__title"><a href="https://alsayadseafood.vercel.app">الصياد برو</a></h3>
+          <p class="work-card__desc">متجر أسماك ومأكولات بحرية: منيو بأسعاره، طلب بالعنوان والموقع، وتوصيل — وبيتثبت على شاشة الموبايل.</p>
+          <div class="work-card__foot">
+            <span class="tag">متجر ويب</span>
+            <a class="work-card__link" href="https://alsayadseafood.vercel.app">افتح الموقع ←</a>
+          </div>
+        </div>
       </article>
-
       <article class="card work-card">
-        <a href="https://manfaa.lovable.app" aria-label="منفعة">
-          <img src="work-manfaa.png" alt="لقطة من موقع منفعة" loading="lazy">
+        <a class="work-card__media" href="https://elmallem.lovable.app" aria-label="المعلم للزيوت">
+          <img src="work-elmallem.webp" alt="لقطة من المعلم للزيوت" loading="lazy" width="800" height="500">
         </a>
-        <h3><a href="https://manfaa.lovable.app">منفعة</a></h3>
-        <p class="muted">شراء الخردة والحاجات المستعملة في القصير، بأقسام واضحة وطلب مباشر من العميل.</p>
-        <p class="meta-line">النوع: صفحة نشاط وطلب · الحالة: شغّال</p>
-        <p><a class="go" href="https://manfaa.lovable.app">افتح الموقع ←</a></p>
+        <div class="work-card__body">
+          <h3 class="work-card__title"><a href="https://elmallem.lovable.app">المعلم للزيوت</a></h3>
+          <p class="work-card__desc">كتالوج زيوت السيارات بماركاتها وأسعارها، بحث بالاسم أو البراند، والطلب على واتساب.</p>
+          <div class="work-card__foot">
+            <span class="tag">كتالوج وطلب</span>
+            <a class="work-card__link" href="https://elmallem.lovable.app">افتح الموقع ←</a>
+          </div>
+        </div>
       </article>
-
       <article class="card work-card">
-        <a href="https://shaggytours.lovable.app" aria-label="شاجي تورز">
-          <img src="work-shaggy.png" alt="لقطة من موقع شاجي تورز" loading="lazy">
+        <a class="work-card__media" href="https://manfaa.lovable.app" aria-label="منفعة">
+          <img src="work-manfaa.webp" alt="لقطة من منفعة" loading="lazy" width="800" height="500">
         </a>
-        <h3><a href="https://shaggytours.lovable.app">شاجي تورز</a></h3>
-        <p class="muted">رحلات البحر الأحمر من مرسى علم، بالأسعار والصور وحجز مباشر على واتساب.</p>
-        <p class="meta-line">النوع: حجوزات رحلات · الحالة: شغّال</p>
-        <p><a class="go" href="https://shaggytours.lovable.app">افتح الموقع ←</a></p>
+        <div class="work-card__body">
+          <h3 class="work-card__title"><a href="https://manfaa.lovable.app">منفعة</a></h3>
+          <p class="work-card__desc">شراء الخردة والحاجات المستعملة في القصير، بأقسام واضحة وطلب مباشر من العميل.</p>
+          <div class="work-card__foot">
+            <span class="tag">صفحة نشاط وطلب</span>
+            <a class="work-card__link" href="https://manfaa.lovable.app">افتح الموقع ←</a>
+          </div>
+        </div>
       </article>
-
+      <article class="card work-card">
+        <a class="work-card__media" href="https://shaggytours.lovable.app" aria-label="شاجي تورز">
+          <img src="work-shaggy.webp" alt="لقطة من شاجي تورز" loading="lazy" width="800" height="500">
+        </a>
+        <div class="work-card__body">
+          <h3 class="work-card__title"><a href="https://shaggytours.lovable.app">شاجي تورز</a></h3>
+          <p class="work-card__desc">رحلات البحر الأحمر من مرسى علم، بالأسعار والصور وحجز مباشر على واتساب.</p>
+          <div class="work-card__foot">
+            <span class="tag">حجوزات رحلات</span>
+            <a class="work-card__link" href="https://shaggytours.lovable.app">افتح الموقع ←</a>
+          </div>
+        </div>
+      </article>
     </div>
   </div>
 </section>
 
-<section class="sec alt">
+<section class="sec sec--alt">
   <div class="wrap center">
-    <h2>عايز حاجة زي دي؟</h2>
-    <p class="sec-sub center">ابعتلي اسم نشاطك ولينك صفحتك، وهرد عليك بعرض مكتوب في ٢٤ ساعة.</p>
-    <p><a class="btn" href="https://wa.me/201003546212?text=%D8%B4%D9%81%D8%AA%20%D8%B4%D8%BA%D9%84%D9%83%D9%85%20%D9%88%D8%B9%D8%A7%D9%8A%D8%B2%20%D8%AD%D8%A7%D8%AC%D8%A9%20%D8%B2%D9%8A%D9%87">كلّمنا على واتساب</a></p>
+    <div class="sec-head">
+      <h2>عايز حاجة زي دي؟</h2>
+      <p>ابعتلي اسم نشاطك ولينك صفحتك، وهرد عليك بعرض مكتوب في ٢٤ ساعة.</p>
+    </div>
+    <div class="cta-row">
+      <a class="btn btn--lg" href="https://wa.me/201003546212?text=%D8%B4%D9%81%D8%AA%20%D8%B4%D8%BA%D9%84%D9%83%D9%85%20%D9%88%D8%B9%D8%A7%D9%8A%D8%B2%20%D8%AD%D8%A7%D8%AC%D8%A9%20%D8%B2%D9%8A%D9%87%D8%A7">كلّمنا على واتساب</a>
+    </div>
   </div>
 </section>
 
@@ -114,12 +157,19 @@
       <span>JEKTIER</span>
     </div>
     <p class="muted small">موقع شغّال، وبوت يرد على عملاءك ٢٤ ساعة.</p>
+    <ul class="foot-links">
+      <li><a href="index.html#services">الخدمات</a></li>
+      <li><a href="pricing.html">الأسعار</a></li>
+      <li><a href="work.html">أعمالنا</a></li>
+      <li><a href="index.html#about">عن جيكتر</a></li>
+      <li><a href="index.html#contact">تواصل</a></li>
+    </ul>
     <p class="small"><a href="https://wa.me/201003546212">واتساب: +20 100 354 6212</a></p>
-    <p class="muted small">© ٢٠٢٦ جيكتر</p>
+    <p class="muted small">© ٢٠٢٦ جيكتر · القصير، البحر الأحمر</p>
   </div>
 </footer>
 
-<a class="float-wa" href="https://wa.me/201003546212" aria-label="واتساب">واتساب</a>
+<a class="float-wa" href="https://wa.me/201003546212" aria-label="كلّمنا على واتساب">واتساب</a>
 
 <script src="app.js"></script>
 </body>

@@ -141,3 +141,19 @@ section[id]{scroll-margin-top:84px}
 .price-table tr:last-child td{border-bottom:0}
 .price-table td:nth-child(3){color:var(--orange);font-weight:700;white-space:nowrap}
 .price-table td:nth-child(4){color:var(--muted);white-space:nowrap}
+
+/* الجداول على الموبايل: كروت بدل تمرير أفقي */
+@media(max-width:760px){
+  .price-table{min-width:0}
+  .price-table thead{display:none}
+  .price-table,.price-table tbody,.price-table tr,.price-table td{display:block;width:100%}
+  .price-table tr{border:1px solid var(--line);border-radius:12px;margin:0 0 12px;padding:10px 12px;background:#0B1030}
+  .price-table td{border:0;padding:5px 0;white-space:normal}
+  .price-table td:first-child{font-weight:700;font-size:1.05rem;color:#fff}
+  .price-table td:nth-child(2){color:#C9D1E8;font-size:.92rem}
+  .price-table td:nth-child(3),.price-table td:nth-child(4),.price-table td:nth-child(5){display:inline-block;width:auto;margin-inline-end:14px;white-space:normal}
+  .price-table td:nth-child(3)::before{content:"السعر: ";color:var(--muted);font-weight:400}
+  .price-table td:nth-child(4)::before{content:"المدة: ";color:var(--muted)}
+  .price-table td:nth-child(5)::before{content:"الباقة: ";color:var(--muted)}
+  .price-table td:nth-child(3){color:var(--orange)}
+}

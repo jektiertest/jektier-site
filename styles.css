@@ -124,3 +124,20 @@ h3{font-size:1.12rem;font-weight:700}
 @media(max-width:899px){.head-in .btn-sm{display:none}}
 
 section[id]{scroll-margin-top:84px}
+
+/* صفحات داخلية */
+.small-hero{padding:48px 0 26px}
+.center{text-align:center}
+.center .sec-sub{margin-inline:auto}
+.more{margin-top:22px}
+.work-card a img{transition:transform .25s ease}
+.work-card a:hover img{transform:scale(1.02)}
+.meta-line{color:var(--muted);font-size:.84rem;margin:0 0 8px;padding:0 16px}
+.work-card .go{display:inline-block;padding:0 16px 16px;color:var(--cyan);font-size:.92rem}
+.table-wrap{overflow-x:auto;border:1px solid var(--line);border-radius:var(--radius);background:var(--card)}
+.price-table{width:100%;border-collapse:collapse;min-width:720px;font-size:.93rem}
+.price-table th,.price-table td{text-align:right;padding:12px 14px;border-bottom:1px solid var(--line);vertical-align:top}
+.price-table th{background:#0B1030;color:#DCE2F3;font-weight:700;white-space:nowrap}
+.price-table tr:last-child td{border-bottom:0}
+.price-table td:nth-child(3){color:var(--orange);font-weight:700;white-space:nowrap}
+.price-table td:nth-child(4){color:var(--muted);white-space:nowrap}

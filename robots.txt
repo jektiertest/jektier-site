@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://jektiertest.github.io/jektier-site/sitemap.xml
